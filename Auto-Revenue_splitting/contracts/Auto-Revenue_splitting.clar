@@ -216,7 +216,6 @@
         (ok true)
     )
 )
-
 ;; Batch distribution for up to 10 beneficiaries
 (define-public (distribute-all-10)
     (let
