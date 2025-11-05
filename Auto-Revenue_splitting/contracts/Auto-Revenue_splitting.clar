@@ -69,7 +69,6 @@
         )
     )
 )
-
 ;; Deactivate a beneficiary (stops future distributions but keeps history)
 (define-public (deactivate-beneficiary (beneficiary principal))
     (begin
