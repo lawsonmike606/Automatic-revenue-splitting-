@@ -51,7 +51,6 @@
         (ok true)
     )
 )
-
 ;; Update beneficiary percentage
 (define-public (update-beneficiary-percentage (beneficiary principal) (new-percentage uint))
     (begin
