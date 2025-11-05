@@ -86,7 +86,6 @@
         )
     )
 )
-
 ;; Reactivate a beneficiary
 (define-public (reactivate-beneficiary (beneficiary principal))
     (begin
