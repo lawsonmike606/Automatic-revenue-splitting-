@@ -153,7 +153,6 @@
         (ok u0)
     )
 )
-
 ;; Distribute to a single beneficiary by index
 (define-public (distribute-to-beneficiary (index uint))
     (let
