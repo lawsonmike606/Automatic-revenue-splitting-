@@ -117,7 +117,6 @@
         (ok amount)
     )
 )
-
 ;; Helper function to process single beneficiary distribution
 (define-private (process-beneficiary-distribution (beneficiary-address principal) (total-amount uint))
     (match (map-get? beneficiaries beneficiary-address)
