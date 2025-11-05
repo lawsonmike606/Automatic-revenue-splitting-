@@ -103,7 +103,6 @@
         )
     )
 )
-
 ;; Receive revenue (anyone can send STX to this contract)
 (define-public (receive-revenue (amount uint))
     (begin
